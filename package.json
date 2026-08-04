@@ -1,0 +1,37 @@
+{
+  "name": "@scratchrun/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for ScratchRun — ephemeral MicroVM code execution for AI agents",
+  "type": "module",
+  "bin": {
+    "scratchrun-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node --loader ts-node/esm src/index.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "scratchrun",
+    "code-execution",
+    "sandbox",
+    "microvm",
+    "ai-agents"
+  ],
+  "license": "MIT"
+}
