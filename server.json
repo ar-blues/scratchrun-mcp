@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.scratchrun/mcp",
+  "title": "ScratchRun",
+  "description": "Ephemeral MicroVM-isolated code execution for AI agents. Fresh VM per call, hard-purged after.",
+  "repository": {
+    "url": "https://github.com/ar-blues/scratchrun-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@scratchrun/mcp-server",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": [
+        {
+          "name": "SCRATCHRUN_API_KEY",
+          "description": "ScratchRun API key — get one at https://scratchrun.dev",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

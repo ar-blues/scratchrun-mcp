@@ -1,6 +1,7 @@
 {
   "name": "@scratchrun/mcp-server",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "dev.scratchrun/mcp",
   "description": "MCP server for ScratchRun — ephemeral MicroVM code execution for AI agents",
   "type": "module",
   "bin": {
