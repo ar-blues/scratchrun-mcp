@@ -7,12 +7,12 @@
     "url": "https://github.com/ar-blues/scratchrun-mcp",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@scratchrun/mcp-server",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "transport": {
         "type": "stdio"
       },
@@ -20,9 +20,23 @@
       "environmentVariables": [
         {
           "name": "SCRATCHRUN_API_KEY",
-          "description": "ScratchRun API key — get one at https://scratchrun.dev",
+          "description": "ScratchRun API key (get one, no email needed: POST https://api.scratchrun.dev/v1/accounts). Without it the tools are listed but calls only explain how to get one.",
           "isRequired": true,
           "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.scratchrun.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer sr_live_... (needed for tool calls; listing tools needs no key)",
+          "isRequired": false,
           "isSecret": true
         }
       ]
