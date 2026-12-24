@@ -1,14 +1,14 @@
 {
   "name": "@scratchrun/mcp-server",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "mcpName": "dev.scratchrun/mcp",
-  "description": "MCP server for ScratchRun — ephemeral MicroVM code execution for AI agents",
+  "description": "MCP server for ScratchRun \u2014 ephemeral MicroVM code execution for AI agents",
   "type": "module",
   "bin": {
     "scratchrun-mcp": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node -e \"require('fs').copyFileSync('src/tools.json','dist/tools.json')\" && node --test test/*.test.mjs",
     "start": "node dist/index.js",
     "dev": "node --loader ts-node/esm src/index.ts"
   },
